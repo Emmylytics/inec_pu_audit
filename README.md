@@ -89,5 +89,5 @@ This project is intended solely for research, data auditing, and quality assuran
 
 ## 👤 Author
 
-Emmanuel Achugo
+**Emmanuel Achugo**  
 Data Analyst | Machine Learning & Predictive Analytics
