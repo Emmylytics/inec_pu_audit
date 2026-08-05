@@ -1,0 +1,8 @@
+pandas==3.0.5
+selenium==4.46.0
+webdriver-manager==4.1.2
+openpyxl==3.1.5
+python-dotenv==1.2.2
+requests==2.34.2
+tqdm==4.70.0
+loguru==0.7.3
